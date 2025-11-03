@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dependencia Tecnológica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Información sobre la adicción a la tecnología</h1>
+  <p>Rafael Martínez Zárate</p>
+
+  <h2>¿Qué apps te vuelven adicto?</h2>
+  <ul>
+    <li>Instagram</li>
+    <li>TikTok</li>
+  </ul>
+
+  <img src="https://img.freepik.com/vector-premium/icono-instagram_768467-672.jpg?semt=ais_hybrid&w=740&q=80" alt="Instagram">
+  <img src="https://i.pinimg.com/originals/85/4b/a7/854ba713481c997417914869553da4ff.png" alt="TikTok">
+
+  <!--  podcast -->
+  <section class="podcast">
+    <h2>Escucha más sobre la dependencia tecnológica</h2>
+    <p>Un episodio de podcast que explora este fenómeno en detalle:</p>
+    <iframe style="border-radius:12px"
+      src="https://open.spotify.com/episode/71b0y2mPStyFZAkyU5BW3p?si=0c9d9db0a1b74596"
+      width="100%" height="352" frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+  </section>
+
+</body>
+</html>
